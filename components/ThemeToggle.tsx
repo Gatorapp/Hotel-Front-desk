@@ -17,3 +17,4 @@ export default function ThemeToggle() {
     </button>
   );
 }
+// Note: This component is used in TopBar, which is a client component, so we can use hooks and client-side interactivity here.
