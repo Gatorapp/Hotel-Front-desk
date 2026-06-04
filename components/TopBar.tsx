@@ -38,14 +38,20 @@ export default function TopBar() {
         </div>
       </div>
       <div className="flex items-center gap-2">
-        <div className="relative hidden md:block">
-          <Search className="pointer-events-none absolute left-3 top-1/2 h-4 w-4 -translate-y-1/2 text-slate-400" />
+        <form role="search" className="relative hidden md:block">
+          <label className="sr-only" htmlFor="search-input">
+            Search rooms, guests, tasks
+          </label>
+          <Search className="pointer-events-none absolute left-3 top-1/2 h-4 w-4 -translate-y-1/2 text-slate-400" aria-hidden />
           <input
-            type="text"
+            id="search-input"
+            name="q"
+            type="search"
             placeholder="Search rooms, guests, tasks…"
             className="input w-72 pl-9"
+            aria-label="Search rooms, guests, tasks"
           />
-        </div>
+        </form>
         <ThemeToggle />
         <button className="btn-ghost relative" aria-label="Notifications">
           <Bell className="h-4 w-4" />

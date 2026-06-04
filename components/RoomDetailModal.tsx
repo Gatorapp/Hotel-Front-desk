@@ -181,8 +181,9 @@ export default function RoomDetailModal({
                 />
               </div>
               <div>
-                <label className="label">Type</label>
+                <label className="label" htmlFor="task-type-select">Type</label>
                 <select
+                  id="task-type-select"
                   className="input"
                   value={taskType}
                   onChange={(e) => setTaskType(e.target.value as TaskType)}
@@ -192,8 +193,9 @@ export default function RoomDetailModal({
                 </select>
               </div>
               <div>
-                <label className="label">Priority</label>
+                <label className="label" htmlFor="task-priority-select">Priority</label>
                 <select
+                  id="task-priority-select"
                   className="input"
                   value={taskPriority}
                   onChange={(e) =>

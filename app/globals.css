@@ -16,13 +16,16 @@ body {
 
 @layer components {
   .card {
-    @apply bg-white border border-slate-200 rounded-xl shadow-sm dark:bg-slate-900 dark:border-slate-800 dark:shadow-none;
+    @apply bg-white border border-slate-200 rounded-xl shadow-sm dark:bg-slate-900 dark:border-slate-800 dark:shadow-none focus:outline-none;
+  }
+  .card:focus-visible {
+    @apply ring-2 ring-offset-2 ring-brand-500 dark:ring-brand-900/40;
   }
   .btn {
     @apply inline-flex items-center justify-center gap-2 rounded-lg px-3 py-2 text-sm font-medium transition-colors;
   }
   .btn-primary {
-    @apply btn bg-brand-600 text-white hover:bg-brand-700 disabled:opacity-50 disabled:cursor-not-allowed;
+    @apply btn bg-brand-600 text-white hover:bg-brand-700 disabled:opacity-50 disabled:cursor-not-allowed focus:outline-none;
   }
   .btn-ghost {
     @apply btn text-slate-700 hover:bg-slate-100 dark:text-slate-300 dark:hover:bg-slate-800;
